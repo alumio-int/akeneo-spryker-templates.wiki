@@ -1,5 +1,3 @@
-# Spryker templates for Alumio
-
 ## Description
 
 This repository contains a template to create a route from Akeneo to Spryker in Alumio.
