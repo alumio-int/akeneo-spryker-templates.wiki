@@ -50,7 +50,7 @@ requests to Akeneo.
   - Akeneo - Fetch - Product Models without parent
   - Akeneo - Fetch - Product Models with parent
   - Akeneo - Fetch - Products without parent
-  (Please run on this order to have a right data)
+  - (Please run on this order to have a right data)
 - Verify that storages have been updated by going to "Storages"
 - Verify that products and product models have been converted to be compatible with Alumio
 
