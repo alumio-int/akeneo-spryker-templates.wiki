@@ -39,24 +39,18 @@ identifiers.
 - Select "Minimal test" in the transformer tester and run it
 - Verify that the product has been created or updated in Spryker
 
-### Importing and converting Akeneo data to storages
+### Importing and converting Akeneo Product data to storages
 
 Alumio uses data from storages to be able to create a complete product from Akeneo data without having to do many
 requests to Akeneo.
 
 - In Alumio, go to "Integrations - Incoming"
 - Run the following incoming configurations:
-  - Akeneo - Fetch - Attribute Groups
-  - Akeneo - Fetch - Attributes
-  - Akeneo - Fetch - Categories
-  - Akeneo - Fetch - Channels
-  - Akeneo - Fetch - Families
-  - Akeneo - Fetch - Product Models
-  - Akeneo - Fetch - Product Models with parent
-  - Akeneo - Fetch - Product Models without parent
-  - Akeneo - Fetch - Products
   - Akeneo - Fetch - Products with parent
+  - Akeneo - Fetch - Product Models without parent
+  - Akeneo - Fetch - Product Models with parent
   - Akeneo - Fetch - Products without parent
+  (Please run on this order to have a right data)
 - Verify that storages have been updated by going to "Storages"
 - Verify that products and product models have been converted to be compatible with Alumio
 
