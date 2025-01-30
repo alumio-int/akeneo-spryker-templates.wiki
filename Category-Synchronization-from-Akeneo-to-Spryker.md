@@ -2,6 +2,8 @@
 Before we do products synchronization we need make sure we already have all the categories in Spryker system. 
 
 ## Fetching categories from Akeneo
+We use an Incoming Akeneo - Fetch - Categories to get data from Akeneo Server
+![image](https://github.com/user-attachments/assets/a7d187fc-ee72-4ec5-8576-7eea8522a28c)
 ### Convert categories data from Akeneo
 ## Fetching categories from Spryker
 ## Sending categories to Spryker
