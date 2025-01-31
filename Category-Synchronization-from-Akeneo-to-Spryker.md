@@ -8,14 +8,14 @@ The step to do this is by
 ## Fetching categories from Akeneo
 We use an Incoming Akeneo - Fetch - Categories to get data from Akeneo Server this will create a task inside Alumio with data structured as Alumio Base Categories.
 ![image](https://github.com/user-attachments/assets/903da805-80db-4507-a1ba-537c5efb5a77)
-### Akeneo - Prepare convert category - Labels - To localizations
-Akeneo giving us some labels look like this
+:### Akeneo - Prepare convert category - Labels - To localizations
+:Akeneo giving us some labels look like this
 
-<img width="196" alt="Screenshot 2025-01-31 at 14 25 01" src="https://github.com/user-attachments/assets/a36f48c6-924c-45c7-8e62-08b26cb42fbc" />
+:<img width="196" alt="Screenshot 2025-01-31 at 14 25 01" src="https://github.com/user-attachments/assets/a36f48c6-924c-45c7-8e62-08b26cb42fbc" />
 
-As this structure is not friendly to Spryker we need to convert them to a more workable structure, that is why we use this transformer to transform it into this instead
+:As this structure is not friendly to Spryker we need to convert them to a more workable structure, that is why we use this transformer to transform it into this instead
 
-<img width="205" alt="Screenshot 2025-01-31 at 14 33 22" src="https://github.com/user-attachments/assets/5cacba4b-8fa8-4ba2-b652-dc8a71578722" />
+:<img width="205" alt="Screenshot 2025-01-31 at 14 33 22" src="https://github.com/user-attachments/assets/5cacba4b-8fa8-4ba2-b652-dc8a71578722" />
 
 ## Fetching categories from Spryker
 ## Sending categories to Spryker
