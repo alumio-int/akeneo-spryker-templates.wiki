@@ -1,4 +1,4 @@
-The Akeneo-Spryker Template can be used in Alumio to retrieve data from Akeneo and transfer it to Spryker. Learn more about the template [The Akeneo‐Spryker Template: General Information](https://github.com/alumio-int/spryker-templates/wiki/1.1-The-Akeneo%E2%80%90Spryker-Template:-General-Information)
+The Akeneo-Spryker Template can be used in [Alumio](https://www.alumio.com/) to retrieve data from Akeneo and transfer it to Spryker. Learn more about the template [The Akeneo‐Spryker Template: General Information](https://github.com/alumio-int/spryker-templates/wiki/1.1-The-Akeneo%E2%80%90Spryker-Template:-General-Information)
 
 ## Quick Start
 
