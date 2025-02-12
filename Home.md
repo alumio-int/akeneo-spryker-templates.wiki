@@ -2,7 +2,10 @@ The Akeneo-Spryker Template can be used in [Alumio](https://www.alumio.com/) to 
 
 ## Quick Start
 
-* [Quick Start](https://github.com/alumio-int/spryker-templates/wiki/1.2-Quick-Start)
+* [Installation](https://github.com/alumio-int/spryker-templates/wiki/1.2-Installation)
+* [Credentails setup](https://github.com/alumio-int/spryker-templates/wiki/1.3-Credentials-setup)
+* [Customization](https://github.com/alumio-int/spryker-templates/wiki/1.4-Customization)
+* [How to Run the Template](https://github.com/alumio-int/spryker-templates/wiki/1.5-How-to-Run-the-Template)
 
 ## Usage
 
