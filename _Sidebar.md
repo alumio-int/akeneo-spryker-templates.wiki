@@ -5,9 +5,9 @@
 ### Quick Start
 
 * [Installation](https://github.com/alumio-int/spryker-templates/wiki/Installation)
-* [Credentials Setup](https://github.com/alumio-int/spryker-templates/wiki/Credentials-Setup)
+* [Credentials setup](https://github.com/alumio-int/spryker-templates/wiki/Credentials-Setup)
 * [Customization](https://github.com/alumio-int/spryker-templates/wiki/Customization)
-* [How to Run the Template](http://github.com/alumio-int/spryker-templates/wiki/How-to-Run-the-Template)
+* [How to run the Template](http://github.com/alumio-int/spryker-templates/wiki/How-to-Run-the-Template)
 
 ### Synchronization of Categories
 
