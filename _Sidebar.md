@@ -5,6 +5,7 @@
 ### Quick start
 
 * [Installation](https://github.com/alumio-int/spryker-templates/wiki/Installation)
-
+* [Credentials Setup](https://github.com/alumio-int/spryker-templates/wiki/Credentials-Setup)
+* [Customizaion](https://github.com/alumio-int/spryker-templates/wiki/Customization)
 
 ### Usage
