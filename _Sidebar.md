@@ -5,9 +5,9 @@
 ### Quick Start
 
 * [Installation](https://github.com/alumio-int/spryker-templates/wiki/Installation)
-* [Credentials Setup](https://github.com/alumio-int/spryker-templates/wiki/Credentials-Setup)
+* [Credentials setup](https://github.com/alumio-int/spryker-templates/wiki/Credentials-Setup)
 * [Customizaion](https://github.com/alumio-int/spryker-templates/wiki/Customization)
-* [How to Run the Template](http://github.com/alumio-int/spryker-templates/wiki/How-to-Run-the-Template)
+* [How to run the Template](http://github.com/alumio-int/spryker-templates/wiki/How-to-Run-the-Template)
 
 ### Synchronization of Categories
 
@@ -38,9 +38,9 @@
 ### Sending Product Data from Alumio to Spryker
 
 * [Introduction](https://github.com/alumio-int/spryker-templates/wiki/Sending-Product-Data-from-Alumio-to-Spryker.-Route-Setup)
-* [Setup Base information](https://github.com/alumio-int/spryker-templates/wiki/Setup-Base-information)
-* [Configure incoming: Akeneo ‐ Fetch Storage ‐ Product Model Alumio Base](https://github.com/alumio-int/spryker-templates/wiki/Configure-incoming:-Akeneo-%E2%80%90-Fetch-Storage-%E2%80%90-Product-Model-Alumio-Base)
-* [Configure route: Akeneo Synchronize Products to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Configure-route:-Akeneo-Synchronize-Products-to-Spryker)
+* [Base information setup](https://github.com/alumio-int/spryker-templates/wiki/Setup-Base-information)
+* [Configure Incoming: Akeneo ‐ Fetch Storage ‐ Product Model Alumio Base](https://github.com/alumio-int/spryker-templates/wiki/Configure-incoming:-Akeneo-%E2%80%90-Fetch-Storage-%E2%80%90-Product-Model-Alumio-Base)
+* [Configure Route: Akeneo Synchronize Products to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Configure-route:-Akeneo-Synchronize-Products-to-Spryker)
 * [Configure the Scheduler & Parallel processing](https://github.com/alumio-int/spryker-templates/wiki/Configure-the-Scheduler-&-Parallel-processing)
 
 ### Exporting the Template
