@@ -39,8 +39,8 @@
 
 * [Introduction](https://github.com/alumio-int/spryker-templates/wiki/Sending-Product-Data-from-Alumio-to-Spryker.-Route-Setup)
 * [Base information setup](https://github.com/alumio-int/spryker-templates/wiki/Setup-Base-information)
-* [Configuring the Incoming: Akeneo ‐ Fetch Storage ‐ Product Model Alumio Base](https://github.com/alumio-int/spryker-templates/wiki/Configure-incoming:-Akeneo-%E2%80%90-Fetch-Storage-%E2%80%90-Product-Model-Alumio-Base)
-* [Configuring the Route: Akeneo Synchronize Products to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Configure-route:-Akeneo-Synchronize-Products-to-Spryker)
+* [Configuring the Incoming: Akeneo ‐ Fetch Storage ‐ Product Model Alumio Base](https://github.com/alumio-int/spryker-templates/wiki/Configuring-the-Incoming:-Akeneo-%E2%80%90-Fetch-Storage-%E2%80%90-Product-Model-Alumio-Base)
+* [Configuring the Route: Akeneo Synchronize Products to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Configuring-the-Route:-Akeneo-Synchronize-Products-to-Spryker)
 * [Configuring the Scheduler & Parallel processing](https://github.com/alumio-int/spryker-templates/wiki/Configure-the-Scheduler-&-Parallel-processing)
 
 ### The Template Export
