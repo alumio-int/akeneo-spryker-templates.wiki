@@ -6,7 +6,7 @@
 
 * [Installation](https://github.com/alumio-int/spryker-templates/wiki/Installation)
 * [Credentials setup](https://github.com/alumio-int/spryker-templates/wiki/Credentials-Setup)
-* [Customizaion](https://github.com/alumio-int/spryker-templates/wiki/Customization)
+* [Customization](https://github.com/alumio-int/spryker-templates/wiki/Customization)
 * [How to run the Template](http://github.com/alumio-int/spryker-templates/wiki/How-to-Run-the-Template)
 
 ### Synchronization of Categories
