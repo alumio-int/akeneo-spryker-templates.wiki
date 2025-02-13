@@ -1,6 +1,6 @@
 # Description
 
-* Navigate to **Transformer →  Spryker - Set default information.**
+* Navigate to **Transformer →  Spryker - Set - Base Information.**
 
 * Go to the “Overview” tab to see what kind of information you can set.
 
