@@ -33,7 +33,7 @@
 * [Fetch parent Product Model from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-parent-Product-Model-from-Akeneo)
 * [Fetch children Product Model from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-children-Product-Model-from-Akeneo)
 * [Fetch Simple Product from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-Simple-Product-from-Akeneo)
-* [Automatic fetch product data from Akeneo to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Automatic-fetch-product-data-from-Akeneo-to-Spryker)
+* [Automatic fetch product data from Akeneo to Alumio](https://github.com/alumio-int/spryker-templates/wiki/Automatic-fetch-product-data-from-Akeneo-to-Alumio)
 
 ### Sending Product Data from Alumio to Spryker
 
