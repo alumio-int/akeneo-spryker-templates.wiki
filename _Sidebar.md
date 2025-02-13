@@ -15,7 +15,7 @@
 * [Fetching categories from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetching-categories-from-Akeneo)
 * [Fetching categories from Spryker](https://github.com/alumio-int/spryker-templates/wiki/Fetching-categories-from-Spryker)
 * [Sending categories to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Sending-categories-to-Spryker)
-* [Setup automatic categories synchronization](https://github.com/alumio-int/spryker-templates/wiki/Setup-automatic-categories-synchronization)
+* [Automatic categories synchronization setup](https://github.com/alumio-int/spryker-templates/wiki/Setup-automatic-categories-synchronization)
 
 ### Synchronization of Attributes
 
