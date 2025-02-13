@@ -1,6 +1,6 @@
 ### Introduction
 
-* [General Information](https://github.com/alumio-int/spryker-templates/wiki)
+* [General Information](https://github.com/alumio-int/spryker-templates/wiki/General-Information)
 
 ### Quick Start
 
