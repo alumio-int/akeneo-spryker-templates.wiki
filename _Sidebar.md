@@ -2,7 +2,7 @@
 
 * [General Information](https://github.com/alumio-int/spryker-templates/wiki)
 
-### Quick start
+### Quick Start
 
 * [Installation](https://github.com/alumio-int/spryker-templates/wiki/Installation)
 * [Credentials Setup](https://github.com/alumio-int/spryker-templates/wiki/Credentials-Setup)
@@ -43,6 +43,6 @@
 * [Configure route: Akeneo Synchronize Products to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Configure-route:-Akeneo-Synchronize-Products-to-Spryker)
 * [Configure the Scheduler & Parallel processing](https://github.com/alumio-int/spryker-templates/wiki/Configure-the-Scheduler-&-Parallel-processing)
 
-### Exporting the template
+### Exporting the Template
 
 * [Exporting the Template](https://github.com/alumio-int/spryker-templates/wiki/Exporting-the-Template)
