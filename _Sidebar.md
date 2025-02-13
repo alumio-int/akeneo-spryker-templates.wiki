@@ -45,4 +45,4 @@
 
 ### The Template Export
 
-* [The Template export](https://github.com/alumio-int/spryker-templates/wiki/Exporting-the-Template)
+* [The Template export](https://github.com/alumio-int/spryker-templates/wiki/The-Template-Export)
