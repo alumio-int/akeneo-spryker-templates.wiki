@@ -16,3 +16,20 @@
 * [Fetching categories from Spryker](https://github.com/alumio-int/spryker-templates/wiki/Fetching-categories-from-Spryker)
 * [Sending categories to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Sending-categories-to-Spryker)
 * [Setup automatic categories synchronization](https://github.com/alumio-int/spryker-templates/wiki/Setup-automatic-categories-synchronization)
+
+### Synchronization of attributes
+
+* [Attributes Synchronization from Akeneo to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Attributes-Synchronization-from-Akeneo-to-Spryker)
+* [Fetching families from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetching-families-from-Akeneo)
+* [Fetching attributes from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetching-attributes-from-Akeneo)
+* [Fetching attributes from Spryker](https://github.com/alumio-int/spryker-templates/wiki/Fetching-attributes-from-Spryker)
+* [Sending attributes into Spryker](https://github.com/alumio-int/spryker-templates/wiki/Sending-attributes-into-Spryker)
+* [Setup automatic attributes synchronization](https://github.com/alumio-int/spryker-templates/wiki/Setup-automatic-attributes-synchronization)
+
+### Synchronization of products
+
+* [Fetching Product Data from Akeneo to Alumio](https://github.com/alumio-int/spryker-templates/wiki/Fetching-Product-Data-from-Akeneo-to-Alumio)
+  * [Fetch variants of Product from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-variants-of-Product-from-Akeneo)
+  * [Fetch parent Product Model from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-parent-Product-Model-from-Akeneo)
+  * [Fetch children Product Model from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-children-Product-Model-from-Akeneo)
+  * [Fetch Simple Product from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-Simple-Product-from-Akeneo)
