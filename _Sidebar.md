@@ -43,6 +43,6 @@
 * [Configuring the Route: Akeneo Synchronize Products to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Configure-route:-Akeneo-Synchronize-Products-to-Spryker)
 * [Configuring the Scheduler & Parallel processing](https://github.com/alumio-int/spryker-templates/wiki/Configure-the-Scheduler-&-Parallel-processing)
 
-### The Template Exporting
+### The Template Export
 
-* [The Template exporting](https://github.com/alumio-int/spryker-templates/wiki/Exporting-the-Template)
+* [The Template export](https://github.com/alumio-int/spryker-templates/wiki/Exporting-the-Template)
