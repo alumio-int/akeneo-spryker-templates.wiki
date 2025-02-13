@@ -24,7 +24,7 @@
 * [Fetching attributes from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetching-attributes-from-Akeneo)
 * [Fetching attributes from Spryker](https://github.com/alumio-int/spryker-templates/wiki/Fetching-attributes-from-Spryker)
 * [Sending attributes into Spryker](https://github.com/alumio-int/spryker-templates/wiki/Sending-attributes-into-Spryker)
-* [Setup automatic attributes synchronization](https://github.com/alumio-int/spryker-templates/wiki/Setup-automatic-attributes-synchronization)
+* [Automatic attributes synchronization setup](https://github.com/alumio-int/spryker-templates/wiki/Automatic-attributes-synchronization-setup)
 
 ### Fetching Product Data from Akeneo to Alumio
 
