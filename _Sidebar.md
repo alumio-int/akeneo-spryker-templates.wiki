@@ -11,7 +11,7 @@
 
 ### Synchronization of categories
 
-* [Categories Synchronization from Akeneo to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Categories-Synchronization-from-Akeneo-to-Spryker)
+* [Introduction](https://github.com/alumio-int/spryker-templates/wiki/Categories-Synchronization-from-Akeneo-to-Spryker)
 * [Fetching categories from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetching-categories-from-Akeneo)
 * [Fetching categories from Spryker](https://github.com/alumio-int/spryker-templates/wiki/Fetching-categories-from-Spryker)
 * [Sending categories to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Sending-categories-to-Spryker)
@@ -19,7 +19,7 @@
 
 ### Synchronization of attributes
 
-* [Attributes Synchronization from Akeneo to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Attributes-Synchronization-from-Akeneo-to-Spryker)
+* [Introduction](https://github.com/alumio-int/spryker-templates/wiki/Attributes-Synchronization-from-Akeneo-to-Spryker)
 * [Fetching families from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetching-families-from-Akeneo)
 * [Fetching attributes from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetching-attributes-from-Akeneo)
 * [Fetching attributes from Spryker](https://github.com/alumio-int/spryker-templates/wiki/Fetching-attributes-from-Spryker)
