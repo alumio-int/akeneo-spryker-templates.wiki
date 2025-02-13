@@ -29,19 +29,19 @@
 ### Fetching Product Data from Akeneo to Alumio
 
 * [Introduction](https://github.com/alumio-int/spryker-templates/wiki/Fetching-Product-Data-from-Akeneo-to-Alumio)
-* [Fetch variants of Product from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-variants-of-Product-from-Akeneo)
-* [Fetch parent Product Model from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-parent-Product-Model-from-Akeneo)
-* [Fetch children Product Model from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-children-Product-Model-from-Akeneo)
-* [Fetch Simple Product from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-Simple-Product-from-Akeneo)
-* [Automatic fetch product data from Akeneo to Alumio](https://github.com/alumio-int/spryker-templates/wiki/Automatic-fetch-product-data-from-Akeneo-to-Alumio)
+* [Fetching variants of Product from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-variants-of-Product-from-Akeneo)
+* [Fetching parent Product Model from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-parent-Product-Model-from-Akeneo)
+* [Fetching children Product Model from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-children-Product-Model-from-Akeneo)
+* [Fetching Simple Product from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetch-Simple-Product-from-Akeneo)
+* [Automatic fetching product data from Akeneo to Alumio](https://github.com/alumio-int/spryker-templates/wiki/Automatic-fetch-product-data-from-Akeneo-to-Alumio)
 
 ### Sending Product Data from Alumio to Spryker
 
 * [Introduction](https://github.com/alumio-int/spryker-templates/wiki/Sending-Product-Data-from-Alumio-to-Spryker.-Route-Setup)
 * [Base information setup](https://github.com/alumio-int/spryker-templates/wiki/Setup-Base-information)
-* [Configure Incoming: Akeneo ‐ Fetch Storage ‐ Product Model Alumio Base](https://github.com/alumio-int/spryker-templates/wiki/Configure-incoming:-Akeneo-%E2%80%90-Fetch-Storage-%E2%80%90-Product-Model-Alumio-Base)
-* [Configure Route: Akeneo Synchronize Products to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Configure-route:-Akeneo-Synchronize-Products-to-Spryker)
-* [Configure the Scheduler & Parallel processing](https://github.com/alumio-int/spryker-templates/wiki/Configure-the-Scheduler-&-Parallel-processing)
+* [Configuring the Incoming: Akeneo ‐ Fetch Storage ‐ Product Model Alumio Base](https://github.com/alumio-int/spryker-templates/wiki/Configure-incoming:-Akeneo-%E2%80%90-Fetch-Storage-%E2%80%90-Product-Model-Alumio-Base)
+* [Configuring the Route: Akeneo Synchronize Products to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Configure-route:-Akeneo-Synchronize-Products-to-Spryker)
+* [Configuring the Scheduler & Parallel processing](https://github.com/alumio-int/spryker-templates/wiki/Configure-the-Scheduler-&-Parallel-processing)
 
 ### Exporting the Template
 
