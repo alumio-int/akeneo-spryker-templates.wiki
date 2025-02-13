@@ -53,9 +53,9 @@ This section explains how to customize the Akeneo-Spryker Template.
 
 <img width="1067" alt="Screenshot 2025-02-07 at 15 10 00" src="https://github.com/user-attachments/assets/4017071c-370c-40c5-bb50-b2e12d64f044" />
 
-**Customizing Akeneo Synchronize Products to Spryker - Set Default Information**
+**Customizing Akeneo Synchronize Products to Spryker - Set Base Information**
 
-* Navigate to **Transformer → Spryker - Set default information.**
+* Navigate to **Transformer → Spryker - Set - Base Information.**
 
 * Go to the “Overview” tab to see what kind of information you can set.
 
