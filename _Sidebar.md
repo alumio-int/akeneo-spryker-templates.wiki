@@ -9,7 +9,7 @@
 * [Customizaion](https://github.com/alumio-int/spryker-templates/wiki/Customization)
 * [How to Run the Template](http://github.com/alumio-int/spryker-templates/wiki/How-to-Run-the-Template)
 
-### Synchronization of categories
+### Synchronization of Categories
 
 * [Introduction](https://github.com/alumio-int/spryker-templates/wiki/Categories-Synchronization-from-Akeneo-to-Spryker)
 * [Fetching categories from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetching-categories-from-Akeneo)
@@ -17,7 +17,7 @@
 * [Sending categories to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Sending-categories-to-Spryker)
 * [Setup automatic categories synchronization](https://github.com/alumio-int/spryker-templates/wiki/Setup-automatic-categories-synchronization)
 
-### Synchronization of attributes
+### Synchronization of Attributes
 
 * [Introduction](https://github.com/alumio-int/spryker-templates/wiki/Attributes-Synchronization-from-Akeneo-to-Spryker)
 * [Fetching families from Akeneo](https://github.com/alumio-int/spryker-templates/wiki/Fetching-families-from-Akeneo)
