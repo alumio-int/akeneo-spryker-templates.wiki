@@ -17,9 +17,9 @@ The Template focuses on using Akeneo and Spryker as target applications with Alu
 
 **API Documentation:**
 
-Akeneo: https://api.akeneo.com/concepts/products.html 
+Akeneo v202404.0: https://api.akeneo.com/concepts/products.html 
 
-Alumio: https://apidocs.alumio.com/ 
+Alumio v1: https://apidocs.alumio.com/ 
 
 Spryker: https://docs.spryker.com/docs/pbc/all/data-exchange/202404.0/sending-requests-with-data-exchange-api.html 
 
