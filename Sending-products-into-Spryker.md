@@ -24,11 +24,10 @@ The sending in the Outgoing will be processed by the transformer
 ![image](https://github.com/user-attachments/assets/1324ef37-f603-4b53-a376-ce680b897b63)
 
 ### Spryker - Convert - Abstract product List - From Alumio base product model
-  * The parent sort order is default with 100 at the transformer **"Spryker - Convert - Alumio Base Category - To Spryker Category"**, this transformer is designed to increase the sort order whenever more categories being added.
-
+  * This transformer is designed to Convert the Base Structure into Spryker structure for abstract and concrete products.
 
 ### Spryker - Convert - Assign Base information values to Abstract and Concrete Product List.
-  * This transformer will check current Spryker categories from the Incoming **"Spryker - Fetch - Categories"** to determine either we need to create or update the category in the Spryker System.
+  * This transformer will merge the Base config values with the Spryker structure.
 
 ### Spryker - Send - Abstract products
-  * This transformer will save the current created or updated category to be use in future iteration of the transformer **"Spryker - Check and send - Category"**.
+  * This transformer syncs Spryker abstract and concrete products. It adds necessary identifiers, checks storage for existing product IDs, and sends a POST for new products or a PUT for existing ones. After the API call, it archives key IDs for future use. Requires updated storage before execution.
