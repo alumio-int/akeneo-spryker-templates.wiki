@@ -8,4 +8,5 @@
 
 ![image](https://github.com/user-attachments/assets/cf2bd19b-dcc3-4760-b0ec-848908d002df)
 - This setup also supports parallel processing, allowing you to run multiple schedulers simultaneously, just like we've done:
+
 ![image](https://github.com/user-attachments/assets/440477e8-2716-4800-a5ec-9dcf91d484c4)
